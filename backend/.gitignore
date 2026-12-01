@@ -1,0 +1,27 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime data
+data/index.json
+data/models/
+data/verification/
+data/audio/
+
+data/chroma_db/*
+!data/chroma_db/.gitkeep
+
+data/pdfs/*
+!data/pdfs/.gitkeep
+
+# Generated verification reports
+verification/
+
+# Logs
+*.log

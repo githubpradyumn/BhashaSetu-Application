@@ -1,0 +1,12 @@
+python-dotenv==1.2.4
+pypdf==6.19.0
+rank-bm25==0.2.2
+requests==2.34.2
+fastapi==0.142.2
+uvicorn==0.54.0
+python-multipart==0.0.32
+
+# Hybrid PDF extraction and OCR
+PyMuPDF==2.2
+Pillow==13.0.0
+pytesseract==0.3.13

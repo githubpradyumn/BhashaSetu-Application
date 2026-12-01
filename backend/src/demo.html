@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BhashaSetu offline backup</title>
+<style>body{font:16px system-ui;max-width:850px;margin:3rem auto;padding:1rem;background:#f8fafc;color:#182334}button,input,textarea{font:inherit;padding:.7rem;margin:.4rem 0}textarea{width:95%;height:5rem}pre{white-space:pre-wrap;background:white;padding:1rem;border:1px solid #ddd}button{cursor:pointer}</style>
+<h1>BhashaSetu · Offline backup</h1><p>Lexical evidence retrieval with page references. This mode does not generate or translate answers.</p>
+<label>PDF documents <input id="files" type="file" accept=".pdf" multiple></label><button id="upload">Upload</button><button id="index">Index offline</button><button id="refresh">Refresh documents</button><pre id="docs"></pre>
+<label for="question">Question in English, Hindi or Hinglish</label><textarea id="question"></textarea><button id="ask">Find evidence</button><p id="status" role="status"></p><pre id="answer"></pre><div id="sources"></div>
+<script>
+const el=id=>document.getElementById(id);
+async function request(path,options){const r=await fetch(path,options);const body=await r.json();if(!r.ok)throw Error(body.detail||r.status);return body;}
+async function run(work){el('status').textContent='Working…';try{await work();el('status').textContent='Done';}catch(e){el('status').textContent=e.message;}}
+const refresh=async()=>{const r=await request('/api/documents');el('docs').textContent=r.details.map(d=>d.name+' · '+(d.indexed?'indexed':'needs indexing')).join('\n')||'No PDFs';};
+el('upload').onclick=()=>run(async()=>{const body=new FormData();for(const f of el('files').files)body.append('files',f);await request('/api/upload',{method:'POST',body});await refresh();});
+el('index').onclick=()=>run(async()=>{await request('/api/index?mode=offline',{method:'POST'});await refresh();});el('refresh').onclick=()=>run(refresh);
+el('ask').onclick=()=>run(async()=>{const r=await request('/api/query',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:el('question').value,mode:'offline'})});el('answer').textContent=r.answer;el('sources').replaceChildren();for(const s of r.sources){const p=document.createElement('p');p.textContent=s.citation_id+' · '+s.document+' · page '+s.page;el('sources').appendChild(p);}});run(refresh);
+</script></html>

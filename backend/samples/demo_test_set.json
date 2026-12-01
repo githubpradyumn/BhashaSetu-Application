@@ -1,0 +1,577 @@
+[
+  {
+    "question_id": "LIB001_English_English",
+    "question_group_id": "LIB001",
+    "document_group_id": "synthetic-library",
+    "question": "How many books may students borrow?",
+    "query_language": "English",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      1
+    ],
+    "relevant_passages": [
+      "Students may borrow three books for fourteen days."
+    ],
+    "ground_truth_answer": "Three books.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 1
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "question_id": "LIB001_English_Hindi",
+    "question_group_id": "LIB001",
+    "document_group_id": "synthetic-library",
+    "question": "विद्यार्थी कितनी पुस्तकें ले सकते हैं?",
+    "query_language": "Hindi",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      1
+    ],
+    "relevant_passages": [
+      "Students may borrow three books for fourteen days."
+    ],
+    "ground_truth_answer": "Three books.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 1
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "question_id": "LIB001_English_Hinglish",
+    "question_group_id": "LIB001",
+    "document_group_id": "synthetic-library",
+    "question": "Students kitni books le sakte hain?",
+    "query_language": "Hinglish",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      1
+    ],
+    "relevant_passages": [
+      "Students may borrow three books for fourteen days."
+    ],
+    "ground_truth_answer": "Three books.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 1
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "question_id": "LIB002_English_English",
+    "question_group_id": "LIB002",
+    "document_group_id": "synthetic-library",
+    "question": "When does the library open?",
+    "query_language": "English",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      2
+    ],
+    "relevant_passages": [
+      "The library opens at nine in the morning and closes at five in the evening."
+    ],
+    "ground_truth_answer": "Nine in the morning.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 2
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "question_id": "LIB002_English_Hindi",
+    "question_group_id": "LIB002",
+    "document_group_id": "synthetic-library",
+    "question": "पुस्तकालय कितने बजे खुलता है?",
+    "query_language": "Hindi",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      2
+    ],
+    "relevant_passages": [
+      "The library opens at nine in the morning and closes at five in the evening."
+    ],
+    "ground_truth_answer": "Nine in the morning.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 2
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "question_id": "LIB002_English_Hinglish",
+    "question_group_id": "LIB002",
+    "document_group_id": "synthetic-library",
+    "question": "Library subah kitne baje khulti hai?",
+    "query_language": "Hinglish",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      2
+    ],
+    "relevant_passages": [
+      "The library opens at nine in the morning and closes at five in the evening."
+    ],
+    "ground_truth_answer": "Nine in the morning.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 2
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "question_id": "LIB003_English_English",
+    "question_group_id": "LIB003",
+    "document_group_id": "synthetic-library",
+    "question": "What document is required to borrow books?",
+    "query_language": "English",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      3
+    ],
+    "relevant_passages": [
+      "A valid student identity card is required to borrow books."
+    ],
+    "ground_truth_answer": "A valid student identity card.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 3
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "question_id": "LIB003_English_Hindi",
+    "question_group_id": "LIB003",
+    "document_group_id": "synthetic-library",
+    "question": "पुस्तकें लेने के लिए कौन सा दस्तावेज़ आवश्यक है?",
+    "query_language": "Hindi",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      3
+    ],
+    "relevant_passages": [
+      "A valid student identity card is required to borrow books."
+    ],
+    "ground_truth_answer": "A valid student identity card.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 3
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "question_id": "LIB003_English_Hinglish",
+    "question_group_id": "LIB003",
+    "document_group_id": "synthetic-library",
+    "question": "Books lene ke liye kaunsa document chahiye?",
+    "query_language": "Hinglish",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      3
+    ],
+    "relevant_passages": [
+      "A valid student identity card is required to borrow books."
+    ],
+    "ground_truth_answer": "A valid student identity card.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 3
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "question_id": "LIB004_English_English",
+    "question_group_id": "LIB004",
+    "document_group_id": "synthetic-library",
+    "question": "How many seats does the reading room have?",
+    "query_language": "English",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      4
+    ],
+    "relevant_passages": [
+      "The reading room has forty seats."
+    ],
+    "ground_truth_answer": "Forty seats.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 4
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "question_id": "LIB004_English_Hindi",
+    "question_group_id": "LIB004",
+    "document_group_id": "synthetic-library",
+    "question": "अध्ययन कक्ष में कितनी सीटें हैं?",
+    "query_language": "Hindi",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      4
+    ],
+    "relevant_passages": [
+      "The reading room has forty seats."
+    ],
+    "ground_truth_answer": "Forty seats.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 4
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "question_id": "LIB004_English_Hinglish",
+    "question_group_id": "LIB004",
+    "document_group_id": "synthetic-library",
+    "question": "Reading room mein kitni seats hain?",
+    "query_language": "Hinglish",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      4
+    ],
+    "relevant_passages": [
+      "The reading room has forty seats."
+    ],
+    "ground_truth_answer": "Forty seats.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 4
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "question_id": "LIB005_English_English",
+    "question_group_id": "LIB005",
+    "document_group_id": "synthetic-library",
+    "question": "Where must reference books remain?",
+    "query_language": "English",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      5
+    ],
+    "relevant_passages": [
+      "Reference books must remain inside the library."
+    ],
+    "ground_truth_answer": "Inside the library.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 5
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "question_id": "LIB005_English_Hindi",
+    "question_group_id": "LIB005",
+    "document_group_id": "synthetic-library",
+    "question": "संदर्भ पुस्तकें कहाँ रखनी होंगी?",
+    "query_language": "Hindi",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      5
+    ],
+    "relevant_passages": [
+      "Reference books must remain inside the library."
+    ],
+    "ground_truth_answer": "Inside the library.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 5
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "question_id": "LIB005_English_Hinglish",
+    "question_group_id": "LIB005",
+    "document_group_id": "synthetic-library",
+    "question": "Reference books kahan rakhni hongi?",
+    "query_language": "Hinglish",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      5
+    ],
+    "relevant_passages": [
+      "Reference books must remain inside the library."
+    ],
+    "ground_truth_answer": "Inside the library.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 5
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "question_id": "LIB006_English_English",
+    "question_group_id": "LIB006",
+    "document_group_id": "synthetic-library",
+    "question": "Within how many days must lost books be reported?",
+    "query_language": "English",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      6
+    ],
+    "relevant_passages": [
+      "Lost books must be reported to the librarian within two days."
+    ],
+    "ground_truth_answer": "Within two days.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 6
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "question_id": "LIB006_English_Hindi",
+    "question_group_id": "LIB006",
+    "document_group_id": "synthetic-library",
+    "question": "खोई हुई पुस्तकों की सूचना कितने दिनों में देनी होगी?",
+    "query_language": "Hindi",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      6
+    ],
+    "relevant_passages": [
+      "Lost books must be reported to the librarian within two days."
+    ],
+    "ground_truth_answer": "Within two days.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 6
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "question_id": "LIB006_English_Hinglish",
+    "question_group_id": "LIB006",
+    "document_group_id": "synthetic-library",
+    "question": "Lost books ki report kitne din mein karni hai?",
+    "query_language": "Hinglish",
+    "document_language": "mixed (English and Hindi relevant)",
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "relevant_pages": [
+      6
+    ],
+    "relevant_passages": [
+      "Lost books must be reported to the librarian within two days."
+    ],
+    "ground_truth_answer": "Within two days.",
+    "answerable": true,
+    "source_url": "",
+    "annotation_status": "synthetic, extraction checked; not human reviewed",
+    "split": "development",
+    "relevant_evidence": [
+      {
+        "document": "Synthetic_Library_English.pdf",
+        "page": 6
+      },
+      {
+        "document": "Synthetic_Library_Hindi.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "question_id": "UNANSWERABLE_001",
+    "question_group_id": "UNANSWERABLE_001",
+    "document_group_id": "synthetic-library",
+    "question": "What is the library director's salary?",
+    "query_language": "English",
+    "document_language": "mixed",
+    "document_name": "",
+    "relevant_pages": [],
+    "relevant_evidence": [],
+    "relevant_passages": [],
+    "ground_truth_answer": "Not stated.",
+    "answerable": false,
+    "source_url": "",
+    "annotation_status": "synthetic, not human reviewed",
+    "split": "development"
+  }
+]

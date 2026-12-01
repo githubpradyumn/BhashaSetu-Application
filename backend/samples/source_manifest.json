@@ -1,0 +1,20 @@
+[
+  {
+    "document_id": "SYN_LIB_English",
+    "document_name": "Synthetic_Library_English.pdf",
+    "language": "English",
+    "synthetic": true,
+    "source_url": "",
+    "sha256": "3fdd8b49aa9f3c45f7d6272521547d4830397f2854d8ac5915cae6697451e1ae",
+    "license": "Project-created demonstration text"
+  },
+  {
+    "document_id": "SYN_LIB_Hindi",
+    "document_name": "Synthetic_Library_Hindi.pdf",
+    "language": "Hindi",
+    "synthetic": true,
+    "source_url": "",
+    "sha256": "4ef7791d5e182557a376e3e51c8ee9ba9942f0dc8c56297dacd068c770457c27",
+    "license": "Project-created demonstration text"
+  }
+]

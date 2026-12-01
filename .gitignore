@@ -1,0 +1,106 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+dist-ssr/
+.next/
+build/
+coverage/
+*.tsbuildinfo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+project_structure.txt
+backend_refinement_input.txt
+backend/Untitled
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Backend runtime data
+/backend/data/index.json
+/backend/data/models/
+/backend/data/verification/
+/backend/data/chroma_db/*
+!/backend/data/chroma_db/.gitkeep
+/backend/data/pdfs/*
+!/backend/data/pdfs/.gitkeep
+/backend/data/audio/
+
+# Historical datasets
+/backend/datasets/downloads/
+
+# Generated application artifacts
+/artifacts/
+/backend/verification/
+
+# Research backups and indexes
+/evaluation/backups/
+/evaluation/indexes/
+
+# Intermediate query expansion files
+/evaluation/cache/expansion_corrections_staging/
+/evaluation/cache/expansion_corrections_staging_v1/
+
+# Semantic review working files
+/evaluation/results/semantic_review/_review_work/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# LaTeX generated files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out
+
+# Temporary dependency inspection
+backend_dependency_input.txt
+
+release_packaging_input.txt
+
+research_cleanup_input.txt
+
+documentation_refinement_input.txt
